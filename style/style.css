@@ -1,0 +1,156 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.navbar {
+  background-color: #fdfdff79;
+  border-bottom: 1px solid #e3e6e9;
+  border-radius: 5px;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.search-bar {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  
+}
+
+
+.filter-dropdown {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.col-md-3 {
+  flex: 0 0 calc(25% - 15px);
+  /* background-color: #fff; */
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 400px; /* استخدام min-height بدلاً من height */
+}
+
+.col-md-3 img {
+  width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.col-md-3 div {
+  padding: 15px;
+  text-align: center;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: auto; /* للسماح بالتمرير إذا كان المحتوى طويلًا */
+}
+
+.col-md-3 h4 {
+  margin: 10px 0;
+  font-size: 1.2em;
+}
+
+.col-md-3 p {
+  margin: 5px 0;
+  /* color: #666; */
+}
+.back{
+ background-color: #202d36;
+}
+.in{
+  background-color: #2b3743;
+}
+.dark select option {
+  background: #3c4a57;
+  color: #fff;
+}
+ 
+select {
+  background-color: #2b3743; /* خلفية داخل البوكس */
+  color: #fff;              /* لون النص */
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+/* لما تكتبي أو تختاري يظهر لون تاني */
+.search-box:focus, 
+select:focus {
+  background-color: #dee9f357; /* لون أغمق عند التركيز */
+}
+
+/* لتغيير لون الـ placeholder */
+.search-box::placeholder {
+  color: #bbb; /* لون الكتابة الرمادية جوه placeholder */
+}
+@media (max-width: 992px) {
+  .col-md-3 {
+    flex: 0 0 calc(33.33% - 13.33px);
+    min-height: 350px; /* تحديث min-height للشاشات المتوسطة */
+  }
+}
+
+@media (max-width: 768px) {
+  .col-md-3 {
+    flex: 0 0 calc(50% - 10px);
+    min-height: 300px; /* تحديث min-height للشاشات الصغيرة */
+  }
+}
+
+@media (max-width: 576px) {
+  .col-md-3 {
+    flex: 0 0 100%;
+    min-height: 250px; /* تحديث min-height للشاشات الصغيرة جدًا */
+  }
+  .navbar h2{
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
